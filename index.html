@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Quize App</title>
+</head>
+<body>
+    <!-- A Programming Quize -->
+
+    <div class="quize-box">
+        <h3 id="q"></h3>
+        <ul class="q-answers">
+            <li>
+                <input type="radio" name="answer" id="a" onchange="checkAnswer('a')">
+                <label for="a" id="a_text"></label>
+            </li>
+            <li>
+                <input type="radio" name="answer" id="b" onchange="checkAnswer('b')">
+                <label for="b" id="b_text"></label>
+            </li>
+            <li>
+                <input type="radio" name="answer" id="c" onchange="checkAnswer('c')">
+                <label for="c" id="c_text"></label>
+            </li>
+            <li>
+                <input type="radio" name="answer" id="d" onchange="checkAnswer('d')">
+                <label for="d" id="d_text"></label>
+            </li>
+            <li>
+                <input type="radio" name="answer" id="e" onchange="checkAnswer('e')">
+                <label for="e" id="e_text"></label>
+            </li>
+            <li>
+                <input type="radio" name="answer" id="f" onchange="checkAnswer('f')">
+                <label for="f" id="f_text"></label>
+            </li>
+        </ul>
+        <button onclick="selectQuestionButton()" class="submit-button" id="submit-button">Submit</button>
+    </div>    
+
+</body>
+
+<script src="quize.js"></script>
+</html>

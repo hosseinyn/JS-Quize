@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Agbalumo&family=Lato:ital@0;1&family=Open+Sans&family=Poppins&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: nowrap;
+    font-family: 'Open Sans' , 'Agbalumo' , 'Poppins' , sans-serif;
+}
+
+body{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #4158D0;
+    background-image: linear-gradient(43deg, #4158D0 0%, #C850C0 46%, #FFCC70 100%);
+}
+
+.quize-box{
+    min-height: 340px;
+    min-width: 400px;
+    background-color: #ffffff;
+    border-radius: 9px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#q{
+    text-align: left !important;
+    font-size: 1.6rem;
+    font-weight: 600;
+    width: 100%;
+}
+
+.q-answers{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: -17px !important;
+}
+
+.q-answers li label{
+    font-size: 1.1rem;
+}
+
+#q,.q-answers{
+    margin: 35px 40px;
+}
+
+.submit-button{
+    width: 100%;
+    height: 45px;
+    border-radius: 1.5px;
+    background-color: #5670ef;
+    color: #ffffffff;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border: 0;
+    outline: none;
+    position: absolute;
+    bottom: 0;
+}
